@@ -1,2 +1,2 @@
 # iris-flower-classification
-Machine learning project that classifies iris flowers into Setosa, Versicolor, or Virginica using scikit-learn.
+Predicting the species of an iris flower (Setosa, Versicolor, Virginica) from its sepal and petal measurements using machine learning.
